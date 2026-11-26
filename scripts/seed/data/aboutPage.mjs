@@ -82,7 +82,7 @@ const doc = {
           {
             "_type": "span",
             "marks": [],
-            "text": "Madhav KRG Environmental Solution Limited (MKESL) is a subsidiary of MADHAV KRG LIMITED and was incorporated on 25th OCT’2019. It is located in District Fatehgarh Sahib, Punjab. MKESL’s directors include Sudhir Goyal, Sanjeev Kumar and Rahul Goyal. MKESL is associated with the MADHAV KRG GROUP, one of the leading manufacturers of Tempcore TMT Rebars, galvanized rebars and MS Pipes in India. The group aims to accelerate India’s growth by enabling green infrastructure and is committed to innovation, customer delight, employee augmentation, integrity, excellence and patriotism. Strongly, believe in giving back to society and nature."
+            "text": "Madhav KRG Environmental Solution Limited (MKESL) is a subsidiary of Madhav KRG Limited and was incorporated on 25th OCT’2019. It is located in District Fatehgarh Sahib, Punjab. MKESL’s directors include Sudhir Goyal, Sanjeev Kumar and Rahul Goyal. MKESL is associated with the Madhav KRG Group, one of the leading manufacturers of Tempcore TMT Rebars, galvanized rebars and MS Pipes in India. The group aims to accelerate India’s growth by enabling green infrastructure and is committed to innovation, customer delight, employee augmentation, integrity, excellence and patriotism. Strongly, believe in giving back to society and nature."
           }
         ],
         "markDefs": [],
