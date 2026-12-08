@@ -229,7 +229,7 @@ export default function EhsPageContent({ data }: { data?: EhsPageData }) {
       />
 
       {/* CTA */}
-      <section className="bg-deep-green py-24 sm:py-28">
+      <section className="bg-deep-green py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
             <div className="lg:col-span-8">

@@ -43,7 +43,7 @@ export default function ProcessesTeaser({
     "Others may use similar processes, but no one had patented one before us.";
 
   return (
-    <section id="processes" className="bg-white py-20 sm:py-28">
+    <section id="processes" className="bg-white py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <motion.div
           initial={{ opacity: 0, y: 16 }}

@@ -353,7 +353,7 @@ export default function AboutPageContent({ data }: { data?: AboutPageData }) {
       </section>
 
       {/* Values */}
-      <section id="values" className="bg-white py-24 sm:py-32">
+      <section id="values" className="scroll-mt-24 bg-white pb-24 sm:pb-32">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="max-w-3xl">
             <span className="text-xs uppercase tracking-[0.2em] text-accent">
@@ -445,7 +445,7 @@ export default function AboutPageContent({ data }: { data?: AboutPageData }) {
       </section>
 
       {/* Timeline */}
-      <section className="bg-mint py-24 sm:py-32">
+      <section className="bg-mint pb-24 sm:pb-32">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="mx-auto max-w-3xl text-center">
             <span className="text-xs uppercase tracking-[0.2em] text-accent">

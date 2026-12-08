@@ -98,7 +98,7 @@ export default function PageHero({
             className="h-auto w-full"
           />
         </div>
-        <div className="mx-auto max-w-7xl px-5 py-12 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
+        <div className="mx-auto max-w-7xl px-6 py-12 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
           <motion.span
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
@@ -162,7 +162,7 @@ export default function PageHero({
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_100%,rgba(0,0,0,0.35),transparent)]" />
 
       <div
-        className={`relative mx-auto flex min-h-[70vh] max-w-7xl flex-col justify-end px-5 pb-14 pt-28 sm:min-h-[78vh] sm:px-10 sm:pb-20 sm:pt-36 lg:px-16 lg:pb-24 lg:pt-40 ${
+        className={`relative mx-auto flex min-h-[70vh] max-w-7xl flex-col justify-end px-6 pb-14 pt-28 sm:min-h-[78vh] sm:px-10 sm:pb-20 sm:pt-36 lg:px-16 lg:pb-24 lg:pt-40 ${
           isCenter ? "items-center text-center" : ""
         }`}
       >

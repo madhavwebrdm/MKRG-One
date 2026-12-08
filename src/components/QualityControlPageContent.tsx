@@ -191,7 +191,7 @@ export default function QualityControlPageContent({ data }: { data?: QualityCont
 
       {/* Quality policy */}
       <section className="bg-mint py-24 sm:py-32">
-        <div className="mx-auto max-w-4xl px-6 sm:px-10 lg:px-16">
+        <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16 *:max-w-3xl">
           <span className="text-xs uppercase tracking-[0.2em] text-accent">
             {str(policy?.eyebrow, DEFAULTS.policy.eyebrow)}
           </span>
@@ -209,7 +209,7 @@ export default function QualityControlPageContent({ data }: { data?: QualityCont
       </section>
 
       {/* CTA */}
-      <section className="bg-deep-green py-24 sm:py-28">
+      <section className="bg-deep-green py-24 sm:py-32">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-6 sm:px-10 lg:grid-cols-12 lg:px-16">
           <div className="lg:col-span-8">
             <AnimatedHeading className="font-serif text-3xl leading-tight text-white sm:text-4xl">

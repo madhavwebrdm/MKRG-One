@@ -145,7 +145,7 @@ export default function CsrFocusAreaContent({
       </section>
 
       {/* Other focus areas */}
-      <section className="bg-mint py-24 sm:py-28">
+      <section className="bg-mint py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="flex items-end justify-between gap-6">
             <AnimatedHeading className="font-serif text-2xl leading-tight text-ink sm:text-3xl">

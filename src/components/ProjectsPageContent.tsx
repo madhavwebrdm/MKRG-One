@@ -576,7 +576,7 @@ export default function ProjectsPageContent({ data }: { data?: ProjectsPageData 
       </section>
 
       {/* Circular economy contribution */}
-      <section className="bg-mint py-24 sm:py-32">
+      <section className="bg-mint pb-24 sm:pb-32">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="max-w-3xl">
             <span className="text-xs uppercase tracking-[0.2em] text-black">
