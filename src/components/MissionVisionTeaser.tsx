@@ -94,7 +94,7 @@ export default function MissionVisionTeaser({
                   <Target className="h-4 w-4" />
                   {missionLabel ?? "Mission"}
                 </div>
-                <p className="mt-4 font-serif text-xl leading-snug text-ink">
+                <p className="mt-4 text-left font-serif text-xl leading-snug text-ink">
                   {mission}
                 </p>
               </motion.article>
@@ -110,7 +110,7 @@ export default function MissionVisionTeaser({
                   <Compass className="h-4 w-4" />
                   {visionLabel ?? "Vision"}
                 </div>
-                <p className="mt-4 font-serif text-xl leading-snug text-ink">
+                <p className="mt-4 text-left font-serif text-xl leading-snug text-ink">
                   {vision}
                 </p>
               </motion.article>

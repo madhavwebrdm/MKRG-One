@@ -74,6 +74,10 @@ body {
   :where(main, footer) :is(p, li):not([class*="text-center"] *, [class*="text-right"] *) {
     text-align: justify;
   }
+  /* Headings inside a justified list item (card titles) stay left-aligned. */
+  :where(main, footer) li:not([class*="text-center"] *, [class*="text-right"] *) :is(h1, h2, h3, h4, h5, h6) {
+    text-align: left;
+  }
 }
 
 ::selection {
