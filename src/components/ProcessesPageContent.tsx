@@ -98,7 +98,7 @@ export default function ProcessesPageContent({
             {paragraphs(tech?.body, TECHNOLOGY_PARAGRAPHS).map((p, i) => (
               <p
                 key={i}
-                className={`${i === 0 ? "mt-6" : "mt-4"} text-base leading-relaxed text-body sm:text-lg`}
+                className={`${i === 0 ? "mt-6" : "mt-4"} text-justify text-base leading-relaxed text-body [text-align-last:center] sm:text-lg`}
               >
                 {p}
               </p>
