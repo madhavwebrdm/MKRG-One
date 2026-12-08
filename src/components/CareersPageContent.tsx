@@ -224,7 +224,7 @@ export default function CareersPageContent({ data }: { data?: CareersPageData })
         videoUrl={hero?.videoUrl || undefined}
       />
 
-      <section className="bg-white py-24 sm:py-32">
+      <section className="bg-white py-24 sm:py-25">
         <div className="mx-auto max-w-3xl px-6 sm:px-10 lg:px-16">
           <div className="text-center">
             <span className="text-xs uppercase tracking-[0.2em] text-accent">

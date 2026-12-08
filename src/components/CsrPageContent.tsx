@@ -92,7 +92,7 @@ export default function CsrPageContent({ data }: { data?: CsrPageData }) {
       </section>
 
       {/* Focus areas */}
-      <section className="bg-white py-24 sm:py-32">
+      <section className="bg-white py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="max-w-3xl">
             <span className="text-xs uppercase tracking-[0.2em] text-accent">
@@ -160,7 +160,7 @@ export default function CsrPageContent({ data }: { data?: CsrPageData }) {
       </section>
 
       {/* CTA */}
-      <section className="bg-mint py-24 sm:py-32">
+      <section className="bg-mint py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="overflow-hidden rounded-3xl bg-deep-green px-8 py-14 sm:px-14 sm:py-16">
             <div className="max-w-2xl">

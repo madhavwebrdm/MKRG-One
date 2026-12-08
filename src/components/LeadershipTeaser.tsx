@@ -39,7 +39,7 @@ export default function LeadershipTeaser({
   const portrait = portraitUrl || FOUNDER_PORTRAIT;
 
   return (
-    <section className="bg-deep-green py-24 text-white sm:py-32">
+    <section className="bg-deep-green py-24 text-white sm:py-25">
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">

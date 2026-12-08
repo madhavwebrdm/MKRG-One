@@ -105,7 +105,7 @@ export default function WasteWeBuyPageContent({ data }: { data?: WasteWeBuyPageD
       />
 
       {/* Introduction */}
-      <section className="bg-white py-24 sm:py-32">
+      <section className="bg-white py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16 *:max-w-3xl">
           <span className="text-xs uppercase tracking-[0.2em] text-accent">
             {str(intro?.eyebrow, DEFAULTS.intro.eyebrow)}
@@ -120,7 +120,7 @@ export default function WasteWeBuyPageContent({ data }: { data?: WasteWeBuyPageD
       </section>
 
       {/* Materials */}
-      <section className="bg-mint py-24 sm:py-32">
+      <section className="bg-mint py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <ul className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {materials.map((m, i) => (
@@ -162,7 +162,7 @@ export default function WasteWeBuyPageContent({ data }: { data?: WasteWeBuyPageD
       </section>
 
       {/* CTA */}
-      <section className="bg-deep-green py-24 sm:py-32">
+      <section className="bg-deep-green py-24 sm:py-25">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-6 sm:px-10 lg:grid-cols-12 lg:px-16">
           <div className="lg:col-span-8">
             <AnimatedHeading className="font-serif text-3xl leading-tight text-white sm:text-4xl">

@@ -104,7 +104,7 @@ export default function QualityControlPageContent({ data }: { data?: QualityCont
       />
 
       {/* Introduction */}
-      <section className="bg-white py-24 sm:py-32">
+      <section className="bg-white py-24 sm:py-25">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 sm:px-10 lg:grid-cols-12 lg:gap-16 lg:px-16">
           <div className="lg:col-span-6">
             <span className="text-xs uppercase tracking-[0.2em] text-accent">
@@ -125,7 +125,7 @@ export default function QualityControlPageContent({ data }: { data?: QualityCont
       </section>
 
       {/* Commitments */}
-      <section className="bg-mint py-24 sm:py-32">
+      <section className="bg-mint py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="max-w-3xl">
             <span className="text-xs uppercase tracking-[0.2em] text-accent">
@@ -154,7 +154,7 @@ export default function QualityControlPageContent({ data }: { data?: QualityCont
       </section>
 
       {/* Testing & laboratory */}
-      <section className="bg-white py-24 sm:py-32">
+      <section className="bg-white py-24 sm:py-25">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-6 sm:px-10 lg:grid-cols-12 lg:gap-16 lg:px-16">
           <motion.div
             initial={{ opacity: 0, scale: 0.97 }}
@@ -190,7 +190,7 @@ export default function QualityControlPageContent({ data }: { data?: QualityCont
       </section>
 
       {/* Quality policy */}
-      <section className="bg-mint py-24 sm:py-32">
+      <section className="bg-mint py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16 *:max-w-3xl">
           <span className="text-xs uppercase tracking-[0.2em] text-accent">
             {str(policy?.eyebrow, DEFAULTS.policy.eyebrow)}
@@ -209,7 +209,7 @@ export default function QualityControlPageContent({ data }: { data?: QualityCont
       </section>
 
       {/* CTA */}
-      <section className="bg-deep-green py-24 sm:py-32">
+      <section className="bg-deep-green py-24 sm:py-25">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-6 sm:px-10 lg:grid-cols-12 lg:px-16">
           <div className="lg:col-span-8">
             <AnimatedHeading className="font-serif text-3xl leading-tight text-white sm:text-4xl">

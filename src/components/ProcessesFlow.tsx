@@ -116,7 +116,7 @@ export default function ProcessesFlow({
 
   return (
     <>
-      <section id="processes" className="bg-mint py-24 sm:py-32">
+      <section id="processes" className="bg-mint py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="grid grid-cols-1 items-end gap-10 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-7">
@@ -145,7 +145,7 @@ export default function ProcessesFlow({
 
 function FlowCallout({ text }: { text: string }) {
   return (
-    <section className="bg-deep-green py-24 text-white sm:py-32">
+    <section className="bg-deep-green py-24 text-white sm:py-25">
       <div className="mx-auto max-w-5xl px-6 text-center sm:px-10 lg:px-16">
         <AnimatedHeading className="font-serif text-3xl leading-tight text-white sm:text-4xl lg:text-5xl">
           {text}

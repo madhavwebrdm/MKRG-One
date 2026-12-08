@@ -400,7 +400,7 @@ export default function ContactPageContent({ data }: { data?: ContactPageData })
       />
 
       {/* Enquiry form + contact details */}
-      <section className="bg-white py-24 sm:py-32">
+      <section className="bg-white py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-7">
@@ -508,7 +508,7 @@ export default function ContactPageContent({ data }: { data?: ContactPageData })
       </section>
 
       {/* Map */}
-      <section className="bg-mint py-24 sm:py-32">
+      <section className="bg-mint py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="flex flex-col items-start gap-3">
             <span className="text-xs uppercase tracking-[0.2em] text-accent">

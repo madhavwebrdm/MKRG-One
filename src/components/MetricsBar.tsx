@@ -44,7 +44,7 @@ export default function MetricsBar({
   );
 
   return (
-    <section id="metrics" ref={root} className="bg-mint py-24 sm:py-32">
+    <section id="metrics" ref={root} className="bg-mint py-24 sm:py-25">
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="metrics-head max-w-3xl">
           <span className="text-xs uppercase tracking-[0.2em] text-deep-green">

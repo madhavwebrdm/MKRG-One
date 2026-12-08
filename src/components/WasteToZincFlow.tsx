@@ -48,7 +48,7 @@ export default function WasteToZincFlow({ data }: { data?: WasteToZincData }) {
     : FLOW.steps;
 
   return (
-    <section id="waste-to-zinc" className="bg-mint py-24 sm:py-32">
+    <section id="waste-to-zinc" className="bg-mint py-24 sm:py-25">
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         {/* Header: heading left, caption centred, patent badge right.
             On phones the badge sits beside the heading and the caption drops below. */}

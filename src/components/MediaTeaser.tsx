@@ -81,7 +81,7 @@ export default function MediaTeaser({
   const ctaLabel = ctaLabelProp ?? "Browse the gallery";
   const ctaHref = ctaHrefProp ?? "/media";
   return (
-    <section className="bg-white py-24 sm:py-32">
+    <section className="bg-white py-24 sm:py-25">
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">

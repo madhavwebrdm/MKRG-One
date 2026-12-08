@@ -126,7 +126,7 @@ function Pillar({
   const items: Item[] = data?.items?.length ? data.items : fallback;
 
   return (
-    <section className={`${background === "white" ? "bg-white" : "bg-mint"} py-24 sm:py-32`}>
+    <section className={`${background === "white" ? "bg-white" : "bg-mint"} py-24 sm:py-25`}>
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="max-w-3xl">
           <span className="text-xs uppercase tracking-[0.2em] text-accent">
@@ -187,7 +187,7 @@ export default function EhsPageContent({ data }: { data?: EhsPageData }) {
       />
 
       {/* Overview statement */}
-      <section className="bg-white py-24 sm:py-32">
+      <section className="bg-white py-24 sm:py-25">
         <div className="mx-auto max-w-4xl px-6 text-center sm:px-10 lg:px-16">
           <AnimatedHeading className="font-serif text-3xl leading-tight text-ink sm:text-4xl lg:text-5xl">
             {str(ov?.heading, "Holistic health comes first.")}
@@ -229,7 +229,7 @@ export default function EhsPageContent({ data }: { data?: EhsPageData }) {
       />
 
       {/* CTA */}
-      <section className="bg-deep-green py-24 sm:py-32">
+      <section className="bg-deep-green py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
             <div className="lg:col-span-8">

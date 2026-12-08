@@ -139,7 +139,7 @@ export default function LeadershipPageContent({
 
       {/* PULL QUOTE mission */}
       <section
-        className="relative isolate overflow-hidden bg-deep-green py-24 text-white sm:py-32"
+        className="relative isolate overflow-hidden bg-deep-green py-24 text-white sm:py-25"
         style={{
           backgroundImage: `url(${quoteBackground})`,
           backgroundSize: "cover",
@@ -248,7 +248,7 @@ function PrincipalSection({
 
   return (
     <section
-      className={`${background === "white" ? "bg-white" : "bg-mint"} py-24 sm:py-32`}
+      className={`${background === "white" ? "bg-white" : "bg-mint"} py-24 sm:py-25`}
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">

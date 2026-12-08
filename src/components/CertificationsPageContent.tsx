@@ -207,7 +207,7 @@ export default function CertificationsPageContent({
       />
 
       {/* Badge grid */}
-      <section className="bg-white py-24 sm:py-32">
+      <section className="bg-white py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="max-w-3xl">
             <span className="text-xs uppercase tracking-[0.2em] text-accent">
@@ -275,7 +275,7 @@ export default function CertificationsPageContent({
       </section>
 
       {/* Award document gallery */}
-      <section className="bg-mint py-24 sm:py-32">
+      <section className="bg-mint py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="max-w-3xl">
             <span className="text-xs uppercase tracking-[0.2em] text-accent">

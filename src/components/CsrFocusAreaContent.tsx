@@ -73,7 +73,7 @@ export default function CsrFocusAreaContent({
       </section>
 
       {/* Initiatives */}
-      <section className="bg-white pb-24 sm:pb-32">
+      <section className="bg-white pb-24 sm:pb-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="max-w-3xl">
             <span className="text-xs uppercase tracking-[0.2em] text-accent">
@@ -145,7 +145,7 @@ export default function CsrFocusAreaContent({
       </section>
 
       {/* Other focus areas */}
-      <section className="bg-mint py-24 sm:py-32">
+      <section className="bg-mint py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="flex items-end justify-between gap-6">
             <AnimatedHeading className="font-serif text-2xl leading-tight text-ink sm:text-3xl">

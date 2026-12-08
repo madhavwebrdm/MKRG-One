@@ -221,7 +221,7 @@ export default function ProductPageContent({ data }: { data?: ProductPageData })
       />
 
       {/* Product family overview */}
-      <section className="bg-white py-24 sm:py-32">
+      <section className="bg-white py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="max-w-3xl">
             <span className="text-xs uppercase tracking-[0.2em] text-accent">
@@ -346,7 +346,7 @@ export default function ProductPageContent({ data }: { data?: ProductPageData })
       <TestCertificates data={data?.testCertificate} />
 
       {/* CTA */}
-      <section className="bg-deep-green py-24 sm:py-32">
+      <section className="bg-deep-green py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
             <div className="lg:col-span-8">
@@ -436,7 +436,7 @@ function ProductRange({
   );
 
   return (
-    <section id={id} className={`${sectionBg} py-24 sm:py-32`}>
+    <section id={id} className={`${sectionBg} py-24 sm:py-25`}>
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="max-w-3xl">
           <span className="text-xs uppercase tracking-[0.2em] text-accent">
@@ -567,7 +567,7 @@ function TestCertificates({ data }: { data?: TestCertificateData }) {
   const linkLabel = str(data?.buttonLabel, TC_DEFAULTS.buttonLabel);
 
   return (
-    <section id="test-certificates" className="bg-mint py-24 sm:py-32">
+    <section id="test-certificates" className="bg-mint py-24 sm:py-25">
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="max-w-3xl">
           <span className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-accent">

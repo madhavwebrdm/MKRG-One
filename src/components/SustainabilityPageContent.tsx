@@ -221,7 +221,7 @@ export default function SustainabilityPageContent({
       />
 
       {/* Environmental impact metrics */}
-      <section className="bg-deep-green py-24 text-white sm:py-32">
+      <section className="bg-deep-green py-24 text-white sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="max-w-3xl">
             <span className="text-xs uppercase tracking-[0.2em] text-white/80">
@@ -243,7 +243,7 @@ export default function SustainabilityPageContent({
       </section>
 
       {/* Pillars / Visuals brief */}
-      <section className="bg-mint py-24 sm:py-32">
+      <section className="bg-mint py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="grid grid-cols-1 items-end gap-10 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-7">
@@ -305,7 +305,7 @@ export default function SustainabilityPageContent({
       </section>
 
       {/* Recycling statistics */}
-      <section className="bg-white py-24 sm:py-32">
+      <section className="bg-white py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
             <motion.div
@@ -361,7 +361,7 @@ export default function SustainabilityPageContent({
       </section>
 
       {/* Community programs CSR + EHS */}
-      <section className="bg-mint py-24 sm:py-32">
+      <section className="bg-mint py-24 sm:py-25">
         <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
           <div className="max-w-3xl">
             <span className="text-xs uppercase tracking-[0.2em] text-accent">

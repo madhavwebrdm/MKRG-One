@@ -63,7 +63,7 @@ export default function SustainabilityTeaser({
   const ctaLabel = ctaLabelProp ?? "See our impact";
   const ctaHref = ctaHrefProp ?? "/sustainability";
   return (
-    <section className="bg-mint py-24 sm:py-32">
+    <section className="bg-mint py-24 sm:py-25">
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           <div className="lg:col-span-6">

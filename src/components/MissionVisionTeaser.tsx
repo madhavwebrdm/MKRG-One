@@ -36,7 +36,7 @@ export default function MissionVisionTeaser({
   const vision =
     visionProp ?? "Accelerating India's growth by enabling Green Infrastructure.";
   return (
-    <section className="relative bg-white py-24 sm:py-32">
+    <section className="relative bg-white py-24 sm:py-25">
       <video
         className="pointer-events-none absolute bottom-0 right-0 mix-blend-multiply"
         style={{ width: "30%", zIndex: 100, paddingBottom: "3%" }}
