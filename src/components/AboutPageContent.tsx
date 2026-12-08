@@ -495,12 +495,17 @@ export default function AboutPageContent({ data }: { data?: AboutPageData }) {
                     }`}
                   >
                     <p className="font-serif text-3xl text-accent">{t.year}</p>
-                    <h3 className="mt-2 font-serif text-2xl leading-snug text-ink">
+                    <h3
+                      className={`mt-2 font-serif text-2xl leading-snug text-ink ${
+                        isLeft ? "lg:text-right" : ""
+                      }`}
+                    >
                       {t.title}
                     </h3>
+                    {/* Justified; on left-hand entries the last line ends at the timeline */}
                     <p
-                      className={`mt-3 text-base leading-relaxed text-body ${
-                        isLeft ? "lg:ml-auto" : ""
+                      className={`mt-3 text-justify text-base leading-relaxed text-body ${
+                        isLeft ? "lg:ml-auto lg:[text-align-last:right]" : ""
                       } lg:max-w-md`}
                     >
                       {t.body}
