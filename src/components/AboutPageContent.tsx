@@ -531,7 +531,7 @@ export default function AboutPageContent({ data }: { data?: AboutPageData }) {
           <AnimatedHeading className="font-serif text-3xl leading-tight text-ink sm:text-4xl lg:text-5xl">
             {str(sustainabilityStatement?.heading, "Driving Sustainable Change")}
           </AnimatedHeading>
-          <p className="mt-6 text-base leading-relaxed text-body sm:text-lg">
+          <p className="mt-6 text-justify text-base leading-relaxed text-body sm:text-lg">
             {str(
               sustainabilityStatement?.body,
               "MKESL contributes to environmental sustainability through its core operations, focused on recycling APCD dust and metal waste. By actively engaging in the recycling process, MKESL helps reduce waste and minimise the extraction of raw new materials. The company manufactures and trades zinc cathodes and zinc ingots, essential components across various industries, while adhering to strict environmental regulations in its manufacturing processes.",
