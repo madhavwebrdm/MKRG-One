@@ -66,6 +66,13 @@ body {
     font-weight: 500;
     letter-spacing: -0.01em;
   }
+
+  /* Client request: all body text justified (headings unchanged). Text inside
+     deliberately centred blocks keeps its centring; an element's own
+     text-center/text-right class still wins because utilities override base. */
+  :where(main, footer) :is(p, li):not([class*="text-center"] *) {
+    text-align: justify;
+  }
 }
 
 ::selection {
