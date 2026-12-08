@@ -68,9 +68,10 @@ body {
   }
 
   /* Client request: all body text justified (headings unchanged). Text inside
-     deliberately centred blocks keeps its centring; an element's own
-     text-center/text-right class still wins because utilities override base. */
-  :where(main, footer) :is(p, li):not([class*="text-center"] *) {
+     deliberately centred or right-aligned blocks (e.g. the left-hand entries of
+     the About timeline) keeps its alignment; an element's own text-center /
+     text-right class still wins because utilities override base. */
+  :where(main, footer) :is(p, li):not([class*="text-center"] *, [class*="text-right"] *) {
     text-align: justify;
   }
 }
